@@ -5,18 +5,19 @@
 
 ## 💫 Sobre mim
 
-<img align="right" src="gifs/7her4ja.gif" width="450">
-
-- 🧑🏽‍💻 Desenvolvedora Front-end.  
-- ⏳ Graduanda em Engenharia de Computação - UFRN.  
-- 🎓 Bacharel em Ciência e Tecnologia - UFRN.
-- 💼 Atualmente atuando na EJETC como assessora de projetos front-end.
-
-<br>
-<br>
-<br>
-<br>
-<br>
+<table>
+  <tr>
+    <td valign="top">
+      <ul>
+        <li>⏳ Graduanda em Engenharia de Computação - UFRN.</li>
+        <li>🎓 Bacharel em Ciência e Tecnologia - UFRN.</li>
+      </ul>
+    </td>
+    <td align="right">
+      <img src="gifs/7her4ja.gif" width="450" alt="GIF ilustrativo">
+    </td>
+  </tr>
+</table>
 
 ## 📈 GitHub Stats
 
@@ -24,16 +25,15 @@
 <img width="40%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lehcibele&layout=compact&theme=gruvbox_light" />
 
 
-## 🔥 My Skills
+## 🔥 Minhas habilidades
 
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-696969?style=for-the-badge&logo=figma&logoColor=figma)
 
 ## 📬 Onde me encontrar
 
